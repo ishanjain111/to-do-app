@@ -3,3 +3,5 @@ This is a basic to-do application. In this application user can add its daily ta
 This application is built using HTML, CSS, Pyhton, and Jinja2 template.
 
 To run this application :: python -m flask --app app run
+
+Testing conflict resolution (Changes in github)
